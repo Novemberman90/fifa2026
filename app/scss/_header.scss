@@ -12,6 +12,9 @@
   }
 }
 .menu {
+  &__btn {
+    display: none;
+  }
   &__list {
     display: flex;
     gap: 5px;
@@ -26,3 +29,86 @@
     @include GeistMono-400;
   }
 }
+
+ @media (max-width: 768px) {
+  .menu {
+
+  &__btn {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 40px;
+      height: 28px;
+      position: relative;
+      z-index: 20;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+  
+      span {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background-color: $white-transparent;
+        transition: all .3s ease;
+      }
+  
+      span:nth-child(1) {
+        top: 0;
+      }
+  
+      span:nth-child(2) {
+        top: 50%;
+        transform: translateY(-50%);
+      }
+  
+      span:nth-child(3) {
+        bottom: 0;
+      }
+  
+      &--open {
+  
+        span {
+          background-color: $green-light;
+        }
+  
+        span:nth-child(1) {
+          top: 50%;
+          transform: translateY(-50%) rotate(45deg);
+        }
+  
+        span:nth-child(2) {
+          opacity: 0;
+        }
+  
+        span:nth-child(3) {
+          bottom: auto;
+          top: 50%;
+          transform: translateY(-50%) rotate(-45deg);
+        }
+      }
+    }
+    &__list {
+      position: absolute;
+      inset: 0;
+      background-color: $black;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+      padding-top: 150px;
+      transform: translateY(-100%);
+      transition: transform 0.3s ease-in-out;
+      &.menu__open {
+        transform: translateY(0);
+      }
+    }
+    &__item {
+      width: 80%;
+      text-align: center;
+    }
+    &__link {
+      width: 100%;
+    }
+  }
+ }

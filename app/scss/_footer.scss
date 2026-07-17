@@ -15,3 +15,16 @@
     color: rgba($color: $green-light, $alpha: .7);
   }
 }
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 0;
+    text-align: center;
+    &__top {
+      justify-content: center;
+    }
+    .menu {
+      display: none;
+    }
+  }
+}

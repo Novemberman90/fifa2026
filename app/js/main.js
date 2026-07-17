@@ -15,5 +15,13 @@ window.addEventListener('DOMContentLoaded',()=>{
 
   });
 
+  const menuBtn = document.querySelector('.menu__btn'),
+        menuList = document.querySelector('.menu__list');
+
+    menuBtn.addEventListener('click',()=>{
+      menuList.classList.toggle('menu__open');
+      menuBtn.classList.toggle('menu__btn--open');
+      document.body.classList.toggle('lock');
+    })
 });
 

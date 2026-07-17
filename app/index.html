@@ -16,6 +16,11 @@
       <img class="logo" src="images/logo.svg" alt="">
     </a>
     <nav class="menu">
+      <button class="menu__btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       <ul class="menu__list">
         <li class="menu__item">
           <a href="#" class="menu__link">Home</a>
@@ -37,7 +42,7 @@
   </div>
 </header>
 <main class="main">
-  <section class="hero" style="background-image: url('../images/bg-hero-top.jpg');">
+  <section class="hero" style="background-image: url('./images/bg-hero-top.jpg');">
     <div class="container">
       <div class="hero__inner">
         <p class="hero__pre-title">
@@ -63,7 +68,7 @@
       The World Cup is more than just soccer. It's the emotions, the tension of every match, and the stories that become
       legends. From the group stage to the final, millions of fans follow every second of the game.
     </p>
-    <dl class="event__list" style="background-image: url('../images/event-bg.jpg');">
+    <dl class="event__list" style="background-image: url('./images/event-bg.jpg');">
       <div class="container event__list-inner">
         <div class="event__list-item">
           <dt>National Teams</dt>
@@ -80,12 +85,13 @@
       </div>
     </dl>
   </section>
+  
   <section class="players">
     <div class="container">
       <h2 class="players__title">Star Players</h2>
       <ul class="players__list">
         <li class="players__item">
-          <img class="players__item-img" src="../images/player-1.webp" alt="">
+          <img class="players__item-img" src="./images/player-1.webp" alt="">
           <div class="players__item-box">
             <p class="players__item-name">Louis Mercier</p>
             <p class="players__item-descr">
@@ -94,7 +100,7 @@
           </div>
         </li>
         <li class="players__item">
-          <img class="players__item-img" src="../images/player-2.webp" alt="">
+          <img class="players__item-img" src="./images/player-2.webp" alt="">
           <div class="players__item-box">
             <p class="players__item-name">Cristiano Ronaldo</p>
             <p class="players__item-descr">
@@ -103,7 +109,7 @@
           </div>
         </li>
         <li class="players__item">
-          <img class="players__item-img" src="../images/player-3.webp" alt="">
+          <img class="players__item-img" src="./images/player-3.webp" alt="">
           <div class="players__item-box">
             <p class="players__item-name">Kylian Mbappé</p>
             <p class="players__item-descr">
@@ -112,7 +118,7 @@
           </div>
         </li>
         <li class="players__item">
-          <img class="players__item-img" src="../images/player-4.webp" alt="">
+          <img class="players__item-img" src="./images/player-4.webp" alt="">
           <div class="players__item-box">
             <p class="players__item-name">Jude Bellingham</p>
             <p class="players__item-descr">
@@ -123,7 +129,8 @@
       </ul>
     </div>
   </section>
-  <section class="atmosphere" style="background-image: url('../images/atma-bg.jpg');">
+
+  <section class="atmosphere" style="background-image: url('./images/atma-bg.jpg');">
     <div class="container">
       <div class="atmosphere__inner">
         <div class="atmosphere__box">
@@ -146,16 +153,16 @@
     </div>
   </section>
 
-  <div class="slider" style="background-image: url('../images/slider-bg.svg');">
+  <div class="slider" style="background-image: url('./images/slider-bg.svg');">
     <div class="container">
-      <!-- Slider main container -->
+      
       <div class="swiper">
-        <!-- Additional required wrapper -->
+        
         <div class="swiper-wrapper">
-          <!-- Slides -->
+          
           <div class="swiper-slide">
             <div class="slider__content">
-              <img class="slider__content-img" src="../images/slider-img-1.jpg" alt="">
+              <img class="slider__content-img" src="./images/slider-img-1.jpg" alt="">
               <div class="slider__content-text">
                 <p>
                   Playing in this championship felt like stepping onto the biggest football stage in the world. Every match brought
@@ -176,7 +183,7 @@
           </div>
           <div class="swiper-slide">
             <div class="slider__content">
-              <img class="slider__content-img" src="../images/slider-img-1.jpg" alt="">
+              <img class="slider__content-img" src="./images/slider-img-1.jpg" alt="">
               <div class="slider__content-text">
                 <p>
                   Playing in this championship felt like stepping onto the biggest football stage in the world. Every match brought
@@ -197,7 +204,7 @@
           </div>
           <div class="swiper-slide">
             <div class="slider__content">
-              <img class="slider__content-img" src="../images/slider-img-1.jpg" alt="">
+              <img class="slider__content-img" src="./images/slider-img-1.jpg" alt="">
               <div class="slider__content-text">
                 <p>
                   Playing in this championship felt like stepping onto the biggest football stage in the world. Every match brought
@@ -218,10 +225,9 @@
           </div>
           ...
         </div>
-        <!-- If we need pagination -->
+        
         <div class="swiper-pagination"></div>
       
-        <!-- If we need navigation buttons -->
         <div class="slider-btn slider-button-prev">
           <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M12.315 14L19.426 7.547L20 7L19.425 6.453L12.314 0L11.109 1.093L16.786 6.241H0V7.759H16.785L11.111 12.907L12.315 14Z" fill="white"/>
@@ -238,7 +244,7 @@
     </div>
   </div>
 
-  <section class="next-match" style="background-image: url('../images/next-match.jpg');">
+  <section class="next-match" style="background-image: url('./images/next-match.jpg');">
     <div class="container">
       <h2 class="next-match__title">
         Ready For The Next Match?
