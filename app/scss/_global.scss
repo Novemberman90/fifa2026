@@ -1,0 +1,65 @@
+@use 'vars' as *;
+@use 'fonts' as *;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+html,
+body {
+  height: 100%;
+}
+ a,
+ button {
+   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+   outline: none
+ }
+ a {
+  color: inherit;
+ }
+
+ button:focus-visible,
+ a:focus-visible {
+   outline: none;
+ }
+
+ button:focus-visible,
+ a:focus-visible {
+   outline: none;
+ }
+
+body {
+  display: flex;
+  flex-direction: column;
+  @include GeistMono-600;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.00em;
+  color: $green-light;
+  position: relative;
+  &.lock {
+    overflow: hidden;
+  }
+}
+
+.main {
+  flex-grow: 1;
+}
+.container {
+  max-width: 1740px;
+  padding: 0 10px;
+  margin: 0 auto;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}

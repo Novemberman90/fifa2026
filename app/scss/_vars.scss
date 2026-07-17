@@ -1,0 +1,51 @@
+$green-light: #d6f1ca;
+$green-cta: #138561;
+$white: #fff;
+$black: #191919;
+$white-transparent: rgba(255, 255, 255, 0.1);
+$grey-light: #B6B6B8;
+
+@mixin GeistMono-400 {
+  font-family: "GeistMono-Regular", sans-serif;
+  font-weight: 400;
+}
+
+@mixin GeistMono-500 {
+  font-family: "GeistMono-Medium", sans-serif;
+  font-weight: 500;
+}
+
+@mixin GeistMono-600 {
+  font-family: "GeistMono-SemiBold", sans-serif;
+  font-weight: 600;
+}
+@mixin TiltWarp-400 {
+  font-family: "TiltWarp-Regular-VariableFont_XROT_YROT", sans-serif;
+  font-weight: 400;
+}
+
+
+
+
+ %checkbox-hidden,
+ %radio-hidden {
+   width: 1px;
+   height: 1px;
+   overflow: hidden;
+   clip: rect(0 0 0 0);
+   position: absolute;
+ }
+ %uppercase{
+   text-transform: uppercase;
+ }
+ %capitalaize {
+  text-transform: capitalize;
+ }
+
+ %visual-hiden {
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    clip: rect(0 0 0 0);
+    position: absolute;
+ }

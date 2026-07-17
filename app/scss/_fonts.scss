@@ -1,0 +1,38 @@
+
+@font-face {
+  font-family: 'GeistMono-Medium';
+  font-weight: 500;
+  font-style: normal;
+  src: local('GeistMono-Medium'),
+    url('../fonts/GeistMono-Medium.woff2') format('woff2'),
+    url('../fonts/GeistMono-Medium.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'GeistMono-Regular';
+  font-weight: 400;
+  font-style: normal;
+  src: local('GeistMono-Regular'),
+    url('../fonts/GeistMono-Regular.woff2') format('woff2'),
+    url('../fonts/GeistMono-Regular.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'GeistMono-SemiBold';
+  font-weight: 600;
+  font-style: normal;
+  src: local('GeistMono-SemiBold'),
+    url('../fonts/GeistMono-SemiBold.woff2') format('woff2'),
+    url('../fonts/GeistMono-SemiBold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TiltWarp-Regular-VariableFont_XROT_YROT';
+  font-weight: 400;
+  font-style: normal;
+  src: local('TiltWarp-Regular-VariableFont_XROT_YROT'),
+    url('../fonts/TiltWarp-Regular-VariableFont_XROT_YROT.woff2') format('woff2'),
+    url('../fonts/TiltWarp-Regular-VariableFont_XROT_YROT.woff') format('woff');
+  font-display: swap;
+}
+

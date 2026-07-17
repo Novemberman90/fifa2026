@@ -1,0 +1,284 @@
+@use 'vars' as *;
+@use 'fonts' as *;
+
+.hero {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top center;
+  
+  &__inner {
+    max-width: 900px;
+    min-height: calc(100vh - 136px); // это для того чтобы получить высоту экрана минус высота хедера чтобы стало по центру высоты
+    padding: 50px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  &__pre-title {
+    font-size: 16px;
+    margin-bottom: 10px; // на мекете 40px, но я уменьшил до 10px чтобы не было слишком много пустого места потому,что заголовок имеет большую высоту строоки
+  }
+  &__title {
+    font-size: 150px;
+    @include TiltWarp-400;
+    line-height: 1.066;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    letter-spacing: -6px;
+  }
+  &__text {
+    max-width: 495px;
+    margin-bottom: 40px;
+  }
+  &__button {
+    background-color: $green-cta;
+    padding: 20px;
+    max-width: 608px;
+    color: inherit;
+    font-size: 16px;
+    @include GeistMono-600;
+  }
+}
+
+.event {
+  background-color: $black;
+  padding-top: 100px;
+  &__title {
+    max-width: 1130px;
+    padding: 0 10px;
+    margin: 0 auto 40px;
+    font-size: 100px;
+    letter-spacing: -5px;
+    line-height: 89px;
+    @include TiltWarp-400;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  &__text {
+    max-width: 714px;
+    padding: 0 10px 40px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  &__list {
+    padding: 420px 0 145px;
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+  }
+  &__list-inner {
+    max-width: 1430px;
+    padding: 0 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  &__list-item {
+    padding-left: 20px;
+    border-left: 1px solid rgba($color: $green-light, $alpha: 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 52px;
+    & dd {
+      @include TiltWarp-400;
+      font-size: 150px;
+      text-transform: uppercase;
+      letter-spacing: -6px;
+    }
+  }
+}
+
+.players {
+  background-color: $black;
+  padding: 100px 0;
+  &__title {
+    font-size: 100px;
+    letter-spacing: -5px;
+    line-height: 89px;
+    @include TiltWarp-400;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  &__list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 140px;
+  }
+  &__item {
+    padding: 10px;
+    background-color: rgba($color: $white, $alpha: 0.1);
+    position: relative;
+    height: 415px;
+    width: 100%;
+  }
+  &__item-img {
+    position: absolute;
+    bottom: 60px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+  }
+
+  &__item-box {
+    background-color: $white;
+    padding: 24px 24px;
+    position: absolute;
+    bottom: 24px;
+    left: 20px;
+    right: 20px;
+    font-size: 18px;
+  }
+  &__item-name {
+    color: $black;
+    font-size: 36px;
+    @include TiltWarp-400;
+    line-height: 30px;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+  }
+  &__item-descr {
+    @include GeistMono-400;
+    color: rgba($color: $black, $alpha: .43);
+  }
+}
+
+.atmosphere {
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: cover;
+  &__inner {
+    min-height: 100vh;
+    padding: 40px 0 114px;
+    display: flex;
+    flex-direction: column;
+  }
+  &__box {
+    max-width: 968px;
+    padding: 20px 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 44px;
+    background: rgba(11, 13, 19, 0.3);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  &__title {
+    font-size: 100px;
+    letter-spacing: -5px;
+    line-height: 89px;
+    @include TiltWarp-400;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+  }
+
+  &__list {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    font-size: 16px;
+    border-top: 1px solid rgba($color: $green-light, $alpha: 0.2);
+    margin-top: auto;
+  }
+
+}
+
+.next-match {
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+  padding: 237px 0;
+  text-align: center;
+  &__title {
+    max-width: 785px;
+    font-size: 100px;
+    letter-spacing: -5px;
+    line-height: 89px;
+    @include TiltWarp-400;
+    text-transform: uppercase;
+    margin: 0 auto;
+  }
+  
+  &__text {
+    max-width: 785px;
+    margin: 0 auto 40px;
+  }
+  
+  &__button {
+    display: inline-block;
+    background-color: $green-cta;
+    padding: 20px 15px;
+    color: inherit;
+    font-size: 16px;
+    @include GeistMono-600;
+  }
+}
+
+.slider {
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  padding: 100px 0;
+  background-color: $black;
+  &__content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 0;
+  }
+  &__content-img{
+    border-radius: 28px;
+  }
+  &__content-text {
+    max-width: 694px;
+    color: $white;
+    p {
+      margin-bottom: 22px;
+    }
+  }
+  &__content-name {
+    margin-bottom: 10px;
+  }
+
+  &__content-descr {
+    margin-bottom: 0px;
+    font-size: 16px;
+    color: $grey-light;
+  }
+}
+.slider-btn {
+  position: absolute;
+  cursor: pointer;
+  top: 80px;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid $white-transparent;
+  border-radius: 50%;
+  z-index: 5;
+}
+.slider-button-prev {
+  transform: rotate(180deg);
+  left: 0;
+}
+.slider-button-next {
+  right: 0;
+}
+.swiper-button-disabled {
+  display: none;
+}
+.swiper-pagination {
+  @include GeistMono-500;
+  color: $white;
+  font-size: 24px;
+  bottom: 80px;
+  display: inline-flex;
+  justify-content: flex-end;
+}

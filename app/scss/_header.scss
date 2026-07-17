@@ -1,0 +1,28 @@
+@use 'vars' as *;
+@use 'fonts' as *;
+
+.header {
+  background-color: $black;
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+.menu {
+  &__list {
+    display: flex;
+    gap: 5px;
+  }
+  &__link{
+    display: inline-block;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    font-size: 16px;
+    line-height: 1;
+    text-transform: uppercase;
+    @include GeistMono-400;
+  }
+}

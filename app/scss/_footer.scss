@@ -1,0 +1,17 @@
+@use 'vars' as *;
+@use 'fonts' as *;
+
+.footer {
+  background-color: $black;
+  padding: 40px 0 80px;
+  &__top {
+    margin-bottom: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &__copy {
+    display: inline-block;
+    color: rgba($color: $green-light, $alpha: .7);
+  }
+}
